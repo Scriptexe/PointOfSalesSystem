@@ -1,2 +1,2 @@
 # PointOfSalesSystem
-This was a home lab project, where i tried to create a POS system
+A Python-based point-of-sale system developed to explore transaction processing and retail software functionality.

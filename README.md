@@ -1,2 +1,2 @@
 # PointOfSalesSystem
-A Python-based point-of-sale system developed to explore transaction processing and retail software functionality.
+A Python-based point-of-sale system designed to manage sales transactions and streamline retail operations.
